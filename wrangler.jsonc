@@ -1,0 +1,5 @@
+{
+ "name":"blackheadgame",
+ "compatibility_date":"2026-12-01",
+ "assets":{"directory":".","html_handling":"force-trailing-slash","not_found_handling":"404-page"}
+}

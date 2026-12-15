@@ -1,0 +1,13 @@
+.wrangler/
+node_modules/
+.env*
+.dev.vars*
+*.log
+.DS_Store
+*.key
+*.pem
+*.map
+/AGENTS.md
+/HANDOFF.md
+/PRD.md
+/PROJECT_NOTES.md
