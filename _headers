@@ -1,0 +1,6 @@
+
+# Partner player
+/play/*
+  Content-Security-Policy: frame-ancestors 'self' https://screw.games https://suzysays.space
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
